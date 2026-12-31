@@ -42,7 +42,7 @@
     "cross-spawn": "^7.0.3",
     "fs-extra": "^11.4.1",
     "get-port": "^7.1.0",
-    "glob": "^14.0.4",
+    "glob": "^15.0.14",
     "is-reachable": "^6.1.0",
     "js-yaml": "^5.5.0",
     "rimraf": "^6.1.4",
